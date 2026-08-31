@@ -1,0 +1,52 @@
+body{
+    background-color:rgb(245,241,253);
+    font-family:arial ;
+}
+
+
+#id1{
+    color:red;
+}
+b{
+    color:red;
+}
+
+
+div{
+     background-color:white;
+
+     
+     
+}
+button{
+    background-color:white;
+    color:blue;
+}
+#small{
+    color:grey;
+
+}
+#sub{
+    background-color:purple;
+    color:white;
+}
+p{
+    color:rgb(2, 2, 52);
+    text-align:center;
+    font-size:30px;
+}
+#dif{
+    font-size:14px;
+     text-align:center;
+}
+
+#i1{
+    font-size:20px;
+     text-align:left;
+}
+
+h1{
+    font-size:50px;
+    color: rgb(4, 4, 92);
+     text-align:left;
+}
